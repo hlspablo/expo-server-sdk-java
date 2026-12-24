@@ -40,8 +40,13 @@ public final class PushNotification {
 
   private String channelId;
 
+  private String collapseId;
+
+  private String tag;
+
   public PushNotification(PushNotification other) {
     this.to = other.to;
+    this.data = other.data;
     this.title = other.title;
     this.subtitle = other.subtitle;
     this.body = other.body;
@@ -51,5 +56,7 @@ public final class PushNotification {
     this.priority = other.priority;
     this.badge = other.badge;
     this.channelId = other.channelId;
+    this.collapseId = other.collapseId;
+    this.tag = other.tag;
   }
 }
