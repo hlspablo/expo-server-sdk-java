@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-		implementation 'io.github.hlspablo:expo-server-sdk-java:3.1.6'
+		implementation 'io.github.hlspablo:expo-server-sdk-java:3.1.7'
 }
 ```
 
