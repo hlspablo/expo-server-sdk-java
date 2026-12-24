@@ -46,6 +46,7 @@ public final class PushNotification {
 
   public PushNotification(PushNotification other) {
     this.to = other.to;
+    this.data = other.data;
     this.title = other.title;
     this.subtitle = other.subtitle;
     this.body = other.body;
